@@ -10,6 +10,7 @@
 
 - [2026 梯子推荐 Top 10](#2026-梯子推荐-top-10)
 - [更多可选的梯子 / 机场](#更多可选的梯子--机场)
+- [梯子优惠码](#梯子优惠码)
 - [买梯子前必看的 5 件事](#买梯子前必看的-5-件事)
 - [梯子怎么用](#梯子怎么用)
 - [常见问题](#常见问题)
@@ -62,6 +63,14 @@
 | 31 | 闪电鼠 | — | [访问官网](https://work02.shandianshuaff.com/#/?code=xowe0M5x) |
 | 32 | 神行加速 | — | [访问官网](https://work.shenxingaff.com/#/?code=4cZ7jUOe) |
 
+## 梯子优惠码
+
+| 梯子 | 优惠码 | 适用套餐 |
+| --- | --- | --- |
+| 闪跃 | `shanyue` | 月付 / 季付 / 半年付（年付一般不可用） |
+
+👉 优惠码使用方法和最新优惠：[tiziha.com 机场优惠码 / 梯子优惠码](https://tiziha.com/youhuima/)
+
 ## 买梯子前必看的 5 件事
 
 1. **没有免费试用**：榜单里的梯子都没有免费试用，建议先买月付体验。
@@ -103,6 +112,7 @@
 
 - 🌐 网站：[梯子哈 tiziha.com](https://tiziha.com/)
 - 📋 完整机场榜：[tiziha.com/jichang-tuijian](https://tiziha.com/jichang-tuijian/)
+- 🎟️ 优惠码：[tiziha.com/youhuima](https://tiziha.com/youhuima/)
 - ✉️ 联系：wanyong26@proton.me
 
 <sub>本仓库部分链接为推广链接，通过链接购买不会让你多花钱。请遵守你所在地区的法律法规。</sub>
