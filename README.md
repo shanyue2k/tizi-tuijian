@@ -4,7 +4,7 @@
 
 想用 Google、YouTube、ChatGPT、Netflix，却不知道该选哪个梯子？这里按推荐顺序列出目前常见的梯子（机场），附官网入口、优惠码和购买注意事项。更详细的介绍和新手教程见 **[tiziha.com 梯子推荐](https://tiziha.com/)**。
 
-**最后更新：2026 年 12 月**
+**最后更新：2026 年 12 月 9 日**
 
 ## 目录
 
@@ -17,57 +17,85 @@
 
 ## 2026 梯子推荐 Top 10
 
-| 排名 | 梯子 | 推荐程度 | 备注 | 官网 |
-| --- | --- | --- | --- | --- |
-| 1 | **闪跃** | ⭐ 主推 | 优惠码 `shanyue` | [访问官网](https://koolykh88.flashleapaff.com/#/?code=6kHcdCND) |
-| 2 | **微风网络** | 次推 | — | [访问官网](https://wep01.breezenetaff.com/#/?code=yPZP8ntR) |
-| 3 | **飞猫云** | 次推 | — | [访问官网](https://flycat1.flycatvipaff.cc/#/?code=ARaIAyVa) |
-| 4 | **暮光加速** | 次推 | — | [访问官网](https://varnexa.twilightaff.com/#?code=BXgQcrPp) |
-| 5 | **大佬云** | 次推 | — | [访问官网](https://a01vipaff.dalaoyunaff.com/#/?code=z0ewmNP1) |
-| 6 | **跨界云** | 次推 | — | [访问官网](https://koolykh88.kuajieaff.com/#/?code=UWUfGLwJ) |
-| 7 | **Firefly** | 次推 | — | [访问官网](https://koolykh88.fireflyaff.com/#/?code=vKGtXoK4) |
-| 8 | **无忧链接** | 次推 | 半年付仅 4 个套餐 | [访问官网](https://vip02.worryfreeaff.com/#/?code=1iaz8bSh) |
-| 9 | **灵猫** | 次推 | 无半年付套餐 | [访问官网](https://vip02.civetaff.com/#?code=uofCWONx) |
-| 10 | **一翻云** | 次推 | — | [访问官网](https://wzjc.1flyunaff.cc/#/register?code=JSuuoEmO) |
+| 排名 | 梯子 | 推荐程度 | 优惠码 | 详细资料 | 官网 |
+| --- | --- | --- | --- | --- | --- |
+| 1 | **闪跃** | ⭐ 主推 | `shanyue` 立减 20% | [闪跃怎么样](https://tiziha.com/jichang/shanyue/) | [访问官网](https://koolykh88.flashleapaff.com/#/?code=6kHcdCND) |
+| 2 | **微风网络** | 次推 | `weifeng90` 立减 10% | [微风网络怎么样](https://tiziha.com/jichang/weifeng/) | [访问官网](https://wep01.breezenetaff.com/#/?code=yPZP8ntR) |
+| 3 | **飞猫云** | 次推 | `flycat888` 立减 20% | [飞猫云怎么样](https://tiziha.com/jichang/feimaoyun/) | [访问官网](https://flycat1.flycatvipaff.cc/#/?code=ARaIAyVa) |
+| 4 | **暮光加速** | 次推 | `mm88` 立减 20% | [暮光加速怎么样](https://tiziha.com/jichang/muguang/) | [访问官网](https://varnexa.twilightaff.com/#?code=BXgQcrPp) |
+| 5 | **大佬云** | 次推 | `dly88` 立减 30% | [大佬云怎么样](https://tiziha.com/jichang/dalaoyun/) | [访问官网](https://a01vipaff.dalaoyunaff.com/#/?code=z0ewmNP1) |
+| 6 | **跨界云** | 次推 | `kuajie` 立减 20% | [跨界云怎么样](https://tiziha.com/jichang/kuajieyun/) | [访问官网](https://koolykh88.kuajieaff.com/#/?code=UWUfGLwJ) |
+| 7 | **Firefly** | 次推 | `firefly` 立减 20% | [Firefly怎么样](https://tiziha.com/jichang/firefly/) | [访问官网](https://koolykh88.fireflyaff.com/#/?code=vKGtXoK4) |
+| 8 | **无忧链接** | 次推 | `wuyou666` 立减 20% | [无忧链接怎么样](https://tiziha.com/jichang/wuyou/) | [访问官网](https://vip02.worryfreeaff.com/#/?code=1iaz8bSh) |
+| 9 | **灵猫** | 次推 | `lingmao` 立减 10% | [灵猫怎么样](https://tiziha.com/jichang/lingmao/) | [访问官网](https://vip02.civetaff.com/#?code=uofCWONx) |
+| 10 | **一翻云** | 次推 | `1FLYYUN` 立减 10% | [一翻云怎么样](https://tiziha.com/jichang/yifanyun/) | [访问官网](https://wzjc.1flyunaff.cc/#/register?code=JSuuoEmO) |
 
 **第一名 闪跃**：本站主推，适合想要一个稳定梯子、日常看 YouTube / 用 ChatGPT 的用户。下单时填优惠码 **`shanyue`** 有折扣（可用于月付 / 季付 / 半年付，年付一般不可用，以官网为准）。
 
-👉 每家梯子的详细说明：[tiziha.com 梯子推荐榜](https://tiziha.com/#bang)
+👉 每家的套餐价格、线路、数据分见各自的详细资料页，全部机场汇总见 [tiziha.com 机场大全](https://tiziha.com/jichang/)，按需求选看 [tiziha.com 选机场](https://tiziha.com/xuan/)。
 
 ## 更多可选的梯子 / 机场
 
-适合想多备一家、或想对比价格的用户。完整 32 家榜单见 **[tiziha.com 机场推荐](https://tiziha.com/jichang-tuijian/)**。
+适合想多备一家、或想对比价格的用户。完整 32 家榜单和价格对比见 **[tiziha.com 机场推荐](https://tiziha.com/jichang-tuijian/)**。
 
-| 排名 | 机场 | 备注 | 官网 |
+| 排名 | 机场 | 优惠码 | 官网 |
 | --- | --- | --- | --- |
-| 11 | 边缘节点 | — | [访问官网](https://work.edgenovaaff.cc/#/register?code=u9EQpiRd) |
-| 12 | 唯兔云 | — | [访问官网](https://fast.v2yunvipaff.com/#/?code=MI5TU4uc) |
-| 13 | 星岛梦 | — | [访问官网](https://kfccbb.xingdaomeng.com/#/?code=DuM0Hk0L) |
-| 14 | U1S1 | — | [访问官网](https://pkdj7.vipaff.cc/#/?code=CmjDmi54) |
-| 15 | 光速云 | — | [访问官网](https://mdlky.gsyaff.com/#/?code=qLcDEGH6) |
-| 16 | 二猫云 | — | [访问官网](https://waaa.2maoyunaff.cc/#/?code=9D1mDPDd) |
-| 17 | 宇宙云 | — | [访问官网](https://wzjc.yuzoucloud.cc/#?code=wosXpe6G) |
-| 18 | 快狸 | — | [访问官网](https://work.kuailicloud.cc/#/register?code=HAR1t07h) |
-| 19 | Sogo云 | — | [访问官网](https://wzjc.sogoyunaff.cc/#?code=avYL6oKj) |
-| 20 | 可信云 | — | [访问官网](https://work.kosingaff.com/#/register?code=4GU1Aspr) |
-| 21 | 全球云 | — | [访问官网](https://sswdh.gcvipaff.com/#/?code=eRpXeR8U) |
-| 22 | 极连云 | 不支持退款 | [访问官网](https://kdjhao.jlyvipaff.com/#/?code=JoPjBQ04) |
-| 23 | 光年梯 | — | [访问官网](https://ggmq.gntaff.com/#/?code=YM3AvAcI) |
-| 24 | 速界 | — | [访问官网](https://work.speedworldaff.cc/#/register?code=C1BkMf5V) |
-| 25 | Flyv | — | [访问官网](https://varnexa.flyvaff.com/#/?code=WLcrPF7c) |
-| 26 | 梯子云 | — | [访问官网](https://varnexa.ladderaff.com/#/?code=edbV60Mz) |
-| 27 | 浪网 | — | [访问官网](https://varnexa.wavenetaff.com/#/?code=XbQPcUKp) |
-| 28 | 灵动云 | — | [访问官网](https://varnexa.lingdongaff.com/#/?code=ezXeHSYf) |
-| 29 | 隐形人 | — | [访问官网](https://varnexa.invisibleaff.com/#/?code=9o70JmYZ) |
-| 30 | 榴莲云 | — | [访问官网](https://work02.liulianyunaff.com/#/?code=f2szyADT) |
-| 31 | 闪电鼠 | — | [访问官网](https://work02.shandianshuaff.com/#/?code=xowe0M5x) |
-| 32 | 神行加速 | — | [访问官网](https://work.shenxingaff.com/#/?code=4cZ7jUOe) |
+| 11 | [边缘节点](https://tiziha.com/jichang/bianyuan/) | `xk808` | [访问官网](https://work.edgenovaaff.cc/#/register?code=u9EQpiRd) |
+| 12 | [唯兔云](https://tiziha.com/jichang/weituyun/) | `weitu666` | [访问官网](https://fast.v2yunvipaff.com/#/?code=MI5TU4uc) |
+| 13 | [星岛梦](https://tiziha.com/jichang/xingdaomeng/) | `2happy80` | [访问官网](https://kfccbb.xingdaomeng.com/#/?code=DuM0Hk0L) |
+| 14 | [U1S1](https://tiziha.com/jichang/u1s1/) | `U1S1` | [访问官网](https://pkdj7.vipaff.cc/#/?code=CmjDmi54) |
+| 15 | [光速云](https://tiziha.com/jichang/guangsuyun/) | `AMM` | [访问官网](https://mdlky.gsyaff.com/#/?code=qLcDEGH6) |
+| 16 | [二猫云](https://tiziha.com/jichang/ermaoyun/) | `Tizizhinan` | [访问官网](https://waaa.2maoyunaff.cc/#/?code=9D1mDPDd) |
+| 17 | [宇宙云](https://tiziha.com/jichang/yuzhouyun/) | `YUZHOU553` | [访问官网](https://wzjc.yuzoucloud.cc/#?code=wosXpe6G) |
+| 18 | [快狸](https://tiziha.com/jichang/kuaili/) | `kuaili996` | [访问官网](https://work.kuailicloud.cc/#/register?code=HAR1t07h) |
+| 19 | [Sogo云](https://tiziha.com/jichang/sogoyun/) | `SOGO10000` | [访问官网](https://wzjc.sogoyunaff.cc/#?code=avYL6oKj) |
+| 20 | [可信云](https://tiziha.com/jichang/kexinyun/) | — | [访问官网](https://work.kosingaff.com/#/register?code=4GU1Aspr) |
+| 21 | [全球云](https://tiziha.com/jichang/quanqiuyun/) | `qq88` | [访问官网](https://sswdh.gcvipaff.com/#/?code=eRpXeR8U) |
+| 22 | [极连云](https://tiziha.com/jichang/jilianyun/) | `JLY888` | [访问官网](https://kdjhao.jlyvipaff.com/#/?code=JoPjBQ04) |
+| 23 | [光年梯](https://tiziha.com/jichang/guangnianti/) | — | [访问官网](https://ggmq.gntaff.com/#/?code=YM3AvAcI) |
+| 24 | [速界](https://tiziha.com/jichang/sujie/) | — | [访问官网](https://work.speedworldaff.cc/#/register?code=C1BkMf5V) |
+| 25 | [Flyv](https://tiziha.com/jichang/flyv/) | `fly1111` | [访问官网](https://varnexa.flyvaff.com/#/?code=WLcrPF7c) |
+| 26 | [梯子云](https://tiziha.com/jichang/tiziyun/) | — | [访问官网](https://varnexa.ladderaff.com/#/?code=edbV60Mz) |
+| 27 | [浪网](https://tiziha.com/jichang/langwang/) | `lw888` | [访问官网](https://varnexa.wavenetaff.com/#/?code=XbQPcUKp) |
+| 28 | [灵动云](https://tiziha.com/jichang/lingdongyun/) | `wsj888` | [访问官网](https://varnexa.lingdongaff.com/#/?code=ezXeHSYf) |
+| 29 | [隐形人](https://tiziha.com/jichang/yinxingren/) | `Double1` | [访问官网](https://varnexa.invisibleaff.com/#/?code=9o70JmYZ) |
+| 30 | [榴莲云](https://tiziha.com/jichang/liulianyun/) | `ll88` | [访问官网](https://work02.liulianyunaff.com/#/?code=f2szyADT) |
+| 31 | [闪电鼠](https://tiziha.com/jichang/shandianshu/) | `sd88` | [访问官网](https://work02.shandianshuaff.com/#/?code=xowe0M5x) |
+| 32 | [神行加速](https://tiziha.com/jichang/shenxing/) | — | [访问官网](https://work.shenxingaff.com/#/?code=4cZ7jUOe) |
 
 ## 梯子优惠码
 
-| 梯子 | 优惠码 | 适用套餐 |
-| --- | --- | --- |
-| 闪跃 | `shanyue` | 月付 / 季付 / 半年付（年付一般不可用） |
+共 27 家机场优惠码，一般可用于**月付 / 季付 / 半年付**，年付通常不可用，一切以官网为准。
+
+| 梯子 | 优惠码 | 折扣 | 官网 |
+| --- | --- | --- | --- |
+| [闪跃](https://tiziha.com/jichang/shanyue/) | `shanyue` | 立减 20% | [去使用](https://koolykh88.flashleapaff.com/#/?code=6kHcdCND) |
+| [微风网络](https://tiziha.com/jichang/weifeng/) | `weifeng90` | 立减 10% | [去使用](https://wep01.breezenetaff.com/#/?code=yPZP8ntR) |
+| [飞猫云](https://tiziha.com/jichang/feimaoyun/) | `flycat888` | 立减 20% | [去使用](https://flycat1.flycatvipaff.cc/#/?code=ARaIAyVa) |
+| [暮光加速](https://tiziha.com/jichang/muguang/) | `mm88` | 立减 20% | [去使用](https://varnexa.twilightaff.com/#?code=BXgQcrPp) |
+| [大佬云](https://tiziha.com/jichang/dalaoyun/) | `dly88` | 立减 30% | [去使用](https://a01vipaff.dalaoyunaff.com/#/?code=z0ewmNP1) |
+| [跨界云](https://tiziha.com/jichang/kuajieyun/) | `kuajie` | 立减 20% | [去使用](https://koolykh88.kuajieaff.com/#/?code=UWUfGLwJ) |
+| [Firefly](https://tiziha.com/jichang/firefly/) | `firefly` | 立减 20% | [去使用](https://koolykh88.fireflyaff.com/#/?code=vKGtXoK4) |
+| [无忧链接](https://tiziha.com/jichang/wuyou/) | `wuyou666` | 立减 20% | [去使用](https://vip02.worryfreeaff.com/#/?code=1iaz8bSh) |
+| [灵猫](https://tiziha.com/jichang/lingmao/) | `lingmao` | 立减 10% | [去使用](https://vip02.civetaff.com/#?code=uofCWONx) |
+| [一翻云](https://tiziha.com/jichang/yifanyun/) | `1FLYYUN` | 立减 10% | [去使用](https://wzjc.1flyunaff.cc/#/register?code=JSuuoEmO) |
+| [边缘节点](https://tiziha.com/jichang/bianyuan/) | `xk808` | 立减 20% | [去使用](https://work.edgenovaaff.cc/#/register?code=u9EQpiRd) |
+| [唯兔云](https://tiziha.com/jichang/weituyun/) | `weitu666` | 立减 10% | [去使用](https://fast.v2yunvipaff.com/#/?code=MI5TU4uc) |
+| [星岛梦](https://tiziha.com/jichang/xingdaomeng/) | `2happy80` | 立减 20% | [去使用](https://kfccbb.xingdaomeng.com/#/?code=DuM0Hk0L) |
+| [U1S1](https://tiziha.com/jichang/u1s1/) | `U1S1` | 立减 20% | [去使用](https://pkdj7.vipaff.cc/#/?code=CmjDmi54) |
+| [光速云](https://tiziha.com/jichang/guangsuyun/) | `AMM` | 立减 15% | [去使用](https://mdlky.gsyaff.com/#/?code=qLcDEGH6) |
+| [二猫云](https://tiziha.com/jichang/ermaoyun/) | `Tizizhinan` | 立减 20% | [去使用](https://waaa.2maoyunaff.cc/#/?code=9D1mDPDd) |
+| [宇宙云](https://tiziha.com/jichang/yuzhouyun/) | `YUZHOU553` | 立减 20% | [去使用](https://wzjc.yuzoucloud.cc/#?code=wosXpe6G) |
+| [快狸](https://tiziha.com/jichang/kuaili/) | `kuaili996` | 立减 10% | [去使用](https://work.kuailicloud.cc/#/register?code=HAR1t07h) |
+| [Sogo云](https://tiziha.com/jichang/sogoyun/) | `SOGO10000` | 立减 10% | [去使用](https://wzjc.sogoyunaff.cc/#?code=avYL6oKj) |
+| [全球云](https://tiziha.com/jichang/quanqiuyun/) | `qq88` | 立减 10% | [去使用](https://sswdh.gcvipaff.com/#/?code=eRpXeR8U) |
+| [极连云](https://tiziha.com/jichang/jilianyun/) | `JLY888` | 立减 20% | [去使用](https://kdjhao.jlyvipaff.com/#/?code=JoPjBQ04) |
+| [Flyv](https://tiziha.com/jichang/flyv/) | `fly1111` | 立减 20% | [去使用](https://varnexa.flyvaff.com/#/?code=WLcrPF7c) |
+| [浪网](https://tiziha.com/jichang/langwang/) | `lw888` | 立减 20% | [去使用](https://varnexa.wavenetaff.com/#/?code=XbQPcUKp) |
+| [灵动云](https://tiziha.com/jichang/lingdongyun/) | `wsj888` | 立减 20% | [去使用](https://varnexa.lingdongaff.com/#/?code=ezXeHSYf) |
+| [隐形人](https://tiziha.com/jichang/yinxingren/) | `Double1` | 立减 12% | [去使用](https://varnexa.invisibleaff.com/#/?code=9o70JmYZ) |
+| [榴莲云](https://tiziha.com/jichang/liulianyun/) | `ll88` | 立减 30% | [去使用](https://work02.liulianyunaff.com/#/?code=f2szyADT) |
+| [闪电鼠](https://tiziha.com/jichang/shandianshu/) | `sd88` | 立减 20% | [去使用](https://work02.shandianshuaff.com/#/?code=xowe0M5x) |
 
 👉 优惠码使用方法和最新优惠：[tiziha.com 机场优惠码 / 梯子优惠码](https://tiziha.com/youhuima/)
 
