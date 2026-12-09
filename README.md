@@ -61,7 +61,6 @@
 | 29 | [隐形人](https://tiziha.com/jichang/yinxingren/) | `Double1` | [访问官网](https://varnexa.invisibleaff.com/#/?code=9o70JmYZ) |
 | 30 | [榴莲云](https://tiziha.com/jichang/liulianyun/) | `ll88` | [访问官网](https://work02.liulianyunaff.com/#/?code=f2szyADT) |
 | 31 | [闪电鼠](https://tiziha.com/jichang/shandianshu/) | `sd88` | [访问官网](https://work02.shandianshuaff.com/#/?code=xowe0M5x) |
-| [神行加速](https://tiziha.com/jichang/shenxing/) | `sx0077` | 立减 20% | [去使用](https://work.shenxingaff.com/#/?code=4cZ7jUOe) |
 | 32 | [神行加速](https://tiziha.com/jichang/shenxing/) | `sx0077` | [访问官网](https://work.shenxingaff.com/#/?code=4cZ7jUOe) |
 
 ## 梯子优惠码
@@ -97,6 +96,7 @@
 | [隐形人](https://tiziha.com/jichang/yinxingren/) | `Double1` | 立减 12% | [去使用](https://varnexa.invisibleaff.com/#/?code=9o70JmYZ) |
 | [榴莲云](https://tiziha.com/jichang/liulianyun/) | `ll88` | 立减 30% | [去使用](https://work02.liulianyunaff.com/#/?code=f2szyADT) |
 | [闪电鼠](https://tiziha.com/jichang/shandianshu/) | `sd88` | 立减 20% | [去使用](https://work02.shandianshuaff.com/#/?code=xowe0M5x) |
+| [神行加速](https://tiziha.com/jichang/shenxing/) | `sx0077` | 立减 20% | [去使用](https://work.shenxingaff.com/#/?code=4cZ7jUOe) |
 
 👉 优惠码使用方法和最新优惠：[tiziha.com 机场优惠码 / 梯子优惠码](https://tiziha.com/youhuima/)
 
