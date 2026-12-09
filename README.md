@@ -135,7 +135,7 @@
 | Clash for Windows | [CFW 停更了怎么办](https://tiziha.com/blog/clash-for-windows/) |
 | 小火箭 | [Shadowrocket 使用教程](https://tiziha.com/blog/shadowrocket-jiaocheng/) |
 | 免费能用吗 | [免费梯子](https://tiziha.com/tizi/mianfei/) · [免费节点](https://tiziha.com/tizi/mianfei-jiedian/) |
-| VPN 怎么选 | [VPN 推荐](https://tiziha.com/tizi/vpn-tuijian/) · [梯子、VPN、加速器的区别](https://tiziha.com/tizi/qubie/) |
+| VPN 怎么选 | [VPN 推荐](https://tiziha.com/tizi/vpn-tuijian/) · [翻墙加速器](https://tiziha.com/tizi/jiasuqi/) · [梯子、VPN、加速器的区别](https://tiziha.com/tizi/qubie/) |
 
 ## 常见问题
 
