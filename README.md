@@ -30,7 +30,7 @@
 | 9 | **灵猫** | 次推 | `lingmao` 立减 10% | [灵猫怎么样](https://tiziha.com/jichang/lingmao/) | [访问官网](https://vip02.civetaff.com/#?code=uofCWONx) |
 | 10 | **一翻云** | 次推 | `1FLYYUN` 立减 10% | [一翻云怎么样](https://tiziha.com/jichang/yifanyun/) | [访问官网](https://wzjc.1flyunaff.cc/#/register?code=JSuuoEmO) |
 
-**第一名 闪跃**：本站主推，适合想要一个稳定梯子、日常看 YouTube / 用 ChatGPT 的用户。下单时填优惠码 **`shanyue`** 有折扣（可用于月付 / 季付 / 半年付，年付一般不可用，以官网为准）。
+**第一名 闪跃**：本站主推，适合想要一个稳定梯子、日常看 YouTube / 用 ChatGPT 的用户。下单时填优惠码 **`shanyue`** 立减 20%（月付到三年付都能用，「年付版」特惠套餐不适用，以官网为准）。
 
 👉 每家的套餐价格、线路、数据分见各自的详细资料页，全部机场汇总见 [tiziha.com 机场大全](https://tiziha.com/jichang/)，按需求选看 [tiziha.com 选机场](https://tiziha.com/xuan/)。
 
@@ -65,7 +65,7 @@
 
 ## 梯子优惠码
 
-共 28 家机场优惠码，一般可用于**月付 / 季付 / 半年付**，年付通常不可用，一切以官网为准。
+共 28 家机场优惠码，**月付 / 季付 / 半年付 / 年付 / 两年付 / 三年付都能用**，「年付版」特惠套餐不适用，一切以官网为准。
 
 | 梯子 | 优惠码 | 折扣 | 官网 |
 | --- | --- | --- | --- |
