@@ -61,11 +61,12 @@
 | 29 | [隐形人](https://tiziha.com/jichang/yinxingren/) | `Double1` | [访问官网](https://varnexa.invisibleaff.com/#/?code=9o70JmYZ) |
 | 30 | [榴莲云](https://tiziha.com/jichang/liulianyun/) | `ll88` | [访问官网](https://work02.liulianyunaff.com/#/?code=f2szyADT) |
 | 31 | [闪电鼠](https://tiziha.com/jichang/shandianshu/) | `sd88` | [访问官网](https://work02.shandianshuaff.com/#/?code=xowe0M5x) |
-| 32 | [神行加速](https://tiziha.com/jichang/shenxing/) | — | [访问官网](https://work.shenxingaff.com/#/?code=4cZ7jUOe) |
+| [神行加速](https://tiziha.com/jichang/shenxing/) | `sx0077` | 立减 20% | [去使用](https://work.shenxingaff.com/#/?code=4cZ7jUOe) |
+| 32 | [神行加速](https://tiziha.com/jichang/shenxing/) | `sx0077` | [访问官网](https://work.shenxingaff.com/#/?code=4cZ7jUOe) |
 
 ## 梯子优惠码
 
-共 27 家机场优惠码，一般可用于**月付 / 季付 / 半年付**，年付通常不可用，一切以官网为准。
+共 28 家机场优惠码，一般可用于**月付 / 季付 / 半年付**，年付通常不可用，一切以官网为准。
 
 | 梯子 | 优惠码 | 折扣 | 官网 |
 | --- | --- | --- | --- |
