@@ -121,7 +121,7 @@
 | 安卓 | Clash Meta for Android、FlClash |
 | iPhone / iPad | Shadowrocket（小火箭，需外区 Apple ID） |
 
-梯子、机场、VPN 有什么区别？看这篇：[梯子、机场、VPN 有什么区别？新手一次看懂](https://tiziha.com/blog/tizi-jichang-vpn-qubie/)
+梯子、机场、VPN 有什么区别？看这篇：[梯子、机场、VPN 有什么区别？新手一次看懂](https://tiziha.com/tizi/qubie/)
 
 ## 常见问题
 
