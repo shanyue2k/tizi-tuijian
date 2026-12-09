@@ -123,6 +123,20 @@
 
 梯子、机场、VPN 有什么区别？看这篇：[梯子、机场、VPN 有什么区别？新手一次看懂](https://tiziha.com/tizi/qubie/)
 
+## 梯子教程
+
+| 想做什么 | 教程 |
+| --- | --- |
+| 第一次翻墙 | [怎么翻墙？科学上网新手指南](https://tiziha.com/tizi/fanqiang/) |
+| 电脑用梯子 | [电脑梯子怎么用（Windows / Mac）](https://tiziha.com/tizi/diannao/) |
+| 手机用梯子 | [手机梯子：苹果、安卓分别怎么装](https://tiziha.com/tizi/shouji/) |
+| 下载客户端 | [梯子软件下载](https://tiziha.com/tizi/ruanjian/) · [VPN 下载](https://tiziha.com/tizi/vpn-xiazai/) |
+| Clash Verge | [Clash Verge 下载使用教程](https://tiziha.com/blog/clash-verge-jiaocheng/) |
+| Clash for Windows | [CFW 停更了怎么办](https://tiziha.com/blog/clash-for-windows/) |
+| 小火箭 | [Shadowrocket 使用教程](https://tiziha.com/blog/shadowrocket-jiaocheng/) |
+| 免费能用吗 | [免费梯子](https://tiziha.com/tizi/mianfei/) · [免费节点](https://tiziha.com/tizi/mianfei-jiedian/) |
+| VPN 怎么选 | [VPN 推荐](https://tiziha.com/tizi/vpn-tuijian/) · [梯子、VPN、加速器的区别](https://tiziha.com/tizi/qubie/) |
+
 ## 常见问题
 
 **梯子是什么意思？**  
