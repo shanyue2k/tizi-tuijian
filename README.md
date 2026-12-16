@@ -134,7 +134,12 @@
 | Clash Verge | [Clash Verge 下载使用教程](https://tiziha.com/blog/clash-verge-jiaocheng/) |
 | Clash for Windows | [CFW 停更了怎么办](https://tiziha.com/blog/clash-for-windows/) |
 | 小火箭 | [Shadowrocket 使用教程](https://tiziha.com/blog/shadowrocket-jiaocheng/) |
+| v2rayN | [v2rayN 使用教程（下载、导入订阅、系统代理）](https://tiziha.com/blog/v2rayn-jiaocheng/) |
 | 免费能用吗 | [免费梯子](https://tiziha.com/tizi/mianfei/) · [免费节点](https://tiziha.com/tizi/mianfei-jiedian/) |
+| 梯子多少钱 | [便宜梯子：梯子多少钱一个月、怎么买](https://tiziha.com/tizi/pianyi/) |
+| 想要稳定 | [稳定的梯子怎么选](https://tiziha.com/tizi/wending/) |
+| 连不上了 | [梯子连不上怎么办（8 步排查）](https://tiziha.com/tizi/lianbushang/) |
+| 跑路 / 被封 | [梯子跑路了怎么办](https://tiziha.com/tizi/paolu/) |
 | VPN 怎么选 | [VPN 推荐](https://tiziha.com/tizi/vpn-tuijian/) · [翻墙加速器](https://tiziha.com/tizi/jiasuqi/) · [梯子、VPN、加速器的区别](https://tiziha.com/tizi/qubie/) |
 
 ## 常见问题
