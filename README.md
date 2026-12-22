@@ -135,7 +135,10 @@
 | Clash for Windows | [CFW 停更了怎么办](https://tiziha.com/blog/clash-for-windows/) |
 | 小火箭 | [Shadowrocket 使用教程](https://tiziha.com/blog/shadowrocket-jiaocheng/) |
 | v2rayN | [v2rayN 使用教程（下载、导入订阅、系统代理）](https://tiziha.com/blog/v2rayn-jiaocheng/) |
-| 免费能用吗 | [免费梯子](https://tiziha.com/tizi/mianfei/) · [免费节点](https://tiziha.com/tizi/mianfei-jiedian/) |
+| v2rayNG（安卓） | [v2rayNG 使用教程（下载哪个 APK、导入订阅、路由设置）](https://tiziha.com/blog/v2rayng-jiaocheng/) |
+| FlClash | [FlClash 使用教程（安卓 / 电脑通用的 Clash 客户端）](https://tiziha.com/blog/flclash-jiaocheng/) |
+| 外区 Apple ID | [外区 Apple ID 注册教程（只在 App Store 登录）](https://tiziha.com/blog/waiqu-apple-id/) |
+| 免费能用吗 | [免费梯子](https://tiziha.com/tizi/mianfei/) · [免费节点](https://tiziha.com/tizi/mianfei-jiedian/) · [免费 VPN](https://tiziha.com/tizi/mianfei-vpn/) |
 | 梯子多少钱 | [便宜梯子：梯子多少钱一个月、怎么买](https://tiziha.com/tizi/pianyi/) |
 | 想要稳定 | [稳定的梯子怎么选](https://tiziha.com/tizi/wending/) |
 | 连不上了 | [梯子连不上怎么办（8 步排查）](https://tiziha.com/tizi/lianbushang/) |
