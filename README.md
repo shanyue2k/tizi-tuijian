@@ -130,7 +130,9 @@
 | 第一次翻墙 | [怎么翻墙？科学上网新手指南](https://tiziha.com/tizi/fanqiang/) |
 | 电脑用梯子 | [电脑梯子怎么用（Windows / Mac）](https://tiziha.com/tizi/diannao/) |
 | 手机用梯子 | [手机梯子：苹果、安卓分别怎么装](https://tiziha.com/tizi/shouji/) |
-| 下载客户端 | [梯子软件下载](https://tiziha.com/tizi/ruanjian/) · [VPN 下载](https://tiziha.com/tizi/vpn-xiazai/) |
+| 下载客户端 | [梯子软件下载](https://tiziha.com/tizi/ruanjian/) · [VPN 下载](https://tiziha.com/tizi/vpn-xiazai/) · [GitHub 梯子](https://tiziha.com/tizi/github/) |
+| 订阅和节点 | [梯子订阅和节点是什么（导入、更新、怎么选节点）](https://tiziha.com/tizi/dingyue/) |
+| 自己搭梯子 | [怎么搭梯子：自己搭还是直接买](https://tiziha.com/tizi/da/) |
 | Clash Verge | [Clash Verge 下载使用教程](https://tiziha.com/blog/clash-verge-jiaocheng/) |
 | Clash for Windows | [CFW 停更了怎么办](https://tiziha.com/blog/clash-for-windows/) |
 | 小火箭 | [Shadowrocket 使用教程](https://tiziha.com/blog/shadowrocket-jiaocheng/) |
@@ -138,7 +140,7 @@
 | v2rayNG（安卓） | [v2rayNG 使用教程（下载哪个 APK、导入订阅、路由设置）](https://tiziha.com/blog/v2rayng-jiaocheng/) |
 | FlClash | [FlClash 使用教程（安卓 / 电脑通用的 Clash 客户端）](https://tiziha.com/blog/flclash-jiaocheng/) |
 | 外区 Apple ID | [外区 Apple ID 注册教程（只在 App Store 登录）](https://tiziha.com/blog/waiqu-apple-id/) |
-| 免费能用吗 | [免费梯子](https://tiziha.com/tizi/mianfei/) · [免费节点](https://tiziha.com/tizi/mianfei-jiedian/) · [免费 VPN](https://tiziha.com/tizi/mianfei-vpn/) |
+| 免费能用吗 | [免费梯子](https://tiziha.com/tizi/mianfei/) · [免费节点](https://tiziha.com/tizi/mianfei-jiedian/) · [免费 VPN](https://tiziha.com/tizi/mianfei-vpn/) · [梯子免费试用](https://tiziha.com/tizi/mianfei-shiyong/) |
 | 梯子多少钱 | [便宜梯子：梯子多少钱一个月、怎么买](https://tiziha.com/tizi/pianyi/) |
 | 想要稳定 | [稳定的梯子怎么选](https://tiziha.com/tizi/wending/) |
 | 连不上了 | [梯子连不上怎么办（8 步排查）](https://tiziha.com/tizi/lianbushang/) |
